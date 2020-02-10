@@ -52,3 +52,19 @@ The questions array can handle one or more question. In order for a question to 
 }
 ```
 # Configuring resources
+Resources are imported from the file `resource.json`
+## Resource (file) structure
+The resource file is made up of one or more resource and should be formatted as follows;
+```
+{
+    "resources": []
+}
+```
+## Resource structure
+The resources array is filled with resource objects that should be formatted as follow;
+```
+{
+    "name": string,
+    "content": string,
+    "tags": []
+}
