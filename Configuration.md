@@ -98,6 +98,7 @@ The resources array is filled with resource objects that should be formatted as 
     "content": string,
     "tags": []
 }
+```
 Attribute | Info
 --- | ---
 Name | The name of the resource to be displayed as the resource heading
