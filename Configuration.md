@@ -13,7 +13,7 @@ A questionnaire is made up of one or more pages and needs to be formatted as fol
 }
 ```
 ## Question types
-The questions array can handle one or more question. A question can be one of the following
+The questions array can handle one or more question. In order for a question to display correctly it needs to be added to the questions array using one of the following structures;
 ### Single choice
 ```
 {
