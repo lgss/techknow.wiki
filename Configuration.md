@@ -1,6 +1,6 @@
 # Configuring questionnaire
 Questions for the questionnaire are imported from the file `assess.json`. Questions in the file must be formatted as follows;
-{
+```{
     "pages": [
         {
             "title": "Example title",
@@ -11,6 +11,6 @@ Questions for the questionnaire are imported from the file `assess.json`. Questi
             ]
         }
     ]
-}
+}```
 
 # Configuring resources
