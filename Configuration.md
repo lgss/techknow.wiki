@@ -29,8 +29,26 @@ The questions array can handle one or more question. A question can be one of th
 }
 ```
 ### Multiple choice
-// TBC
+```
+{
+    "fieldType": "multiple-choice-input",
+    "name": string,
+    "label": string,
+    "options": [
+                   {
+                       "value": string,
+                       "tags":[]
+                   }
+    ]
+}
+```
 ### Single line input
-// TBC
-
+```
+{
+    "fieldType": "small-text-input",
+    "name": string,
+    "label": string,
+    "placeholder": string
+}
+```
 # Configuring resources
