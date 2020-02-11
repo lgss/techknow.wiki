@@ -34,3 +34,7 @@
 # Working practises
 
 ## Developing a feature
+* Checkout and switch to a branch using format `feature/{name-of-the-feature}`
+* Make changes
+* Publish the branch
+* Raise a pull request to master that will be reviewed by a lead dev
