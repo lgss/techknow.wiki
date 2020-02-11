@@ -1,5 +1,35 @@
-# Running project locally
+#  
+## Opening project in local development environment
+* open visual studio code
+* click `file` on the toolbar
+* click `open folder` on the revealed drop down
+* navigate to the project folder in the pop up file explorer
+* click on the project folder
+* click `select folder` on the pop up file explorer
 
-# Developing on the project
+## Running project locally
+* click `terminal` on the toolbar
+* click `new terminal` on the revealed drop down
+* In the terminal window type `npm run dev`
 
-# Running automated user tests locally
+## Configuring automated user tests
+* click `terminal` on the toolbar
+* click `new terminal` on the revealed drop down
+* run `python –m pip install –upgrade pip` to make sure that pip is up to date
+* run `pip install selenium` from the project folder
+* click `view` on the toolbar
+* click `command palette` on the revealed drop down
+* type `python: select interpreter` into the command palette and select a version of python
+* open `command palette` again
+* type `python: configure tests`
+* select `unittest`, `tests`, `*test*.py`
+* select `tests` icon from the activity bar
+* If tests are not displaying, select `discover tests` icon form the tests side bar
+
+## Running automated user tests locally
+* Run the project locally
+* 
+
+# Working practises
+
+## Developing a feature
