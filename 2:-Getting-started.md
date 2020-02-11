@@ -27,7 +27,7 @@
 * If tests are not displaying, select `discover tests` icon form the tests side bar
 
 ## Running automated user tests locally
-* Run the project locally
+* **Important:** Run the project locally
 * select `tests` icon from the activity bar
 * select `run all tests` icon to run all tests or expand the tree to find an select the `run icon` next to a specific test
 
