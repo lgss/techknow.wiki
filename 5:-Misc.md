@@ -1,6 +1,7 @@
 # Development resources
 * [Vue](https://vuejs.org/)
 * [Vuetify](https://vuetifyjs.com/en/)
+* [Branching standards](https://gist.github.com/digitaljhelms/4287848)
 	
 # Additional Learning (To assist working with on the project)
 * [Free code camp: Javascript algorithms and data structures](https://www.freecodecamp.org/learn/)
