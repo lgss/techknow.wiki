@@ -1,9 +1,14 @@
 # Configure your local development environment
 * Git
 * Visual studio code IDE
-* Vetur to assist with writing syntax (Visual studio extension) 
-* Vue dev tools for browser debugging: Chrome | Firefox
 * Clone of source code
+## For development
+* Vetur - vue.js tooling (Visual studio extension) 
+* Vue dev tools - browser debugging: Chrome | Firefox
+## For automated user testing
+* Python 3.7+ [https://www.python.org/downloads/]
+* Python (visual studio extension) [https://code.visualstudio.com/docs/languages/python]
+* Selenium [https://pypi.org/project/selenium/]
 
 # Development resources
 * [Vue](https://vuejs.org/)
