@@ -16,7 +16,7 @@
 * click `terminal` on the toolbar
 * click `new terminal` on the revealed drop down
 * run `python –m pip install –upgrade pip` to make sure that pip is up to date
-* run `pip install selenium` from the project folder
+* run `pip install selenium` from the project folder (Visual studio code may need to be running with administrator privileges)
 * click `view` on the toolbar
 * click `command palette` on the revealed drop down
 * type `python: select interpreter` into the command palette and select a version of python
@@ -28,7 +28,8 @@
 
 ## Running automated user tests locally
 * Run the project locally
-* 
+* select `tests` icon from the activity bar
+* select `run all tests` icon to run all tests or expand the tree to find an select the `run icon` next to a specific test
 
 # Working practises
 
