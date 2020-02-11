@@ -1,5 +1,4 @@
-#  
-## Opening project in local development environment
+ ## Opening project in local development environment
 * open visual studio code
 * click `file` on the toolbar
 * click `open folder` on the revealed drop down
@@ -30,11 +29,3 @@
 * **Important:** Run the project locally
 * select `tests` icon from the activity bar
 * select `run all tests` icon to run all tests or expand the tree to find an select the `run icon` next to a specific test
-
-# Working practises
-
-## Developing a feature
-* Checkout and switch to a branch using format `feature/{name-of-the-feature}`
-* Make changes
-* Publish the branch
-* Raise a pull request to master that will be reviewed by a lead dev
