@@ -25,11 +25,13 @@ The questions array can handle one or more question. In order for a question to 
     "fieldType": "single-choice-input",
     "name": string,
     "label": string,
-    "options": [
+    "choices": [
                    {
                        "value": string,
                        "tags":[]
-                   }
+                   },
+    "includeTags": [],
+    "excludeTags": []
     ]
 }
 ```
@@ -38,21 +40,25 @@ Attribute | Info
 fieldType | Signifies the type of field is displayed on the UI
 name | A unique name for the question
 label | The content of the question that is displayed on the UI
-options | An array of objects that can be selected to answer the question
+choices | An array of objects that can be selected to answer the question
 value | The content of the answer for a given option that is displayed on the UI
 tags | An array of strings for a given option that will be used to match against resources
+includeTags | Used to match against a users response tags. If a match is found the question should be included
+excludeTags | Used to match against a users response tags. If a match is found the question should be excluded
 ### Multiple choice
 ```
 {
     "fieldType": "multiple-choice-input",
     "name": string,
     "label": string,
-    "options": [
+    "choices": [
                    {
                        "value": string,
                        "tags":[]
                    }
-    ]
+    ],
+    "includeTags": [],
+    "excludeTags": []
 }
 ```
 Attribute | Info
@@ -60,9 +66,12 @@ Attribute | Info
 fieldType | Signifies the type of field is displayed on the UI
 name | A unique name for the question
 label | The content of the question that is displayed on the UI
-options | An array of objects that can be selected to answer the question
+choices | An array of objects that can be selected to answer the question
 value | The content of the answer for a given option that is displayed on the UI
 tags | An array of strings for a given option that will be used to match against resources
+includeTags | Used to match against a users response tags. If a match is found the question should be included
+excludeTags | Used to match against a users response tags. If a match is found the question should be excluded
+
 ### Single line input
 ```
 {
