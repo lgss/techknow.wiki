@@ -1,13 +1,13 @@
-# Questionnaire
-The questionnaire is imported from the file `assess.json`.
+# Assessment
+The Assessment is imported from the file `assess.json`.
 ## Page structure
-A questionnaire is made up of one or more pages and needs to be formatted as follows;
+An assessment is made up of one or more pages and needs to be formatted as follows;
 ```
 {
     "pages": [
         {
             "title": string,
-            "questions": []
+            "items": []
         }
     ]
 }
@@ -16,9 +16,9 @@ Attribute | Info
 --- | ---
 pages | An array of page objects
 title | This will appear at the top of each page
-questions | An array of question type objects that will populate as questions on a page
-## Question types
-The questions array can handle one or more question. In order for a question to display correctly it needs to be added to the questions array using one of the following structures;
+items | An array of item objects that will populate as items on a page
+## Field types
+The items array can handle one or more item. In order for a item to display correctly it needs to be added to the items array using one of the following structures;
 ### Single choice
 ```
 {
@@ -38,13 +38,13 @@ The questions array can handle one or more question. In order for a question to 
 Attribute | Info
 --- | ---
 fieldType | Signifies the type of field is displayed on the UI
-name | A unique name for the question
-label | The content of the question that is displayed on the UI
-choices | An array of objects that can be selected to answer the question
-value | The content of the answer for a given option that is displayed on the UI
-tags | An array of strings for a given option that will be used to match against resources
-includeTags | Used to match against a users response tags. If a match is found the question should be included
-excludeTags | Used to match against a users response tags. If a match is found the question should be excluded
+name | A unique name for the item
+label | The content of the item that is displayed on the UI
+choices | An array of objects that can be selected as a response
+value | The content of the response for a given choice that is displayed on the UI
+tags | An array of strings for a given choice that will be used to match against resources
+includeTags | Used to match against a users response tags. If a match is found the item should be included
+excludeTags | Used to match against a users response tags. If a match is found the item should be excluded
 ### Multiple choice
 ```
 {
@@ -64,13 +64,13 @@ excludeTags | Used to match against a users response tags. If a match is found t
 Attribute | Info
 --- | ---
 fieldType | Signifies the type of field is displayed on the UI
-name | A unique name for the question
-label | The content of the question that is displayed on the UI
-choices | An array of objects that can be selected to answer the question
-value | The content of the answer for a given option that is displayed on the UI
-tags | An array of strings for a given option that will be used to match against resources
-includeTags | Used to match against a users response tags. If a match is found the question should be included
-excludeTags | Used to match against a users response tags. If a match is found the question should be excluded
+name | A unique name for the item
+label | The content of the item that is displayed on the UI
+choices | An array of objects that can be selected as a response
+value | The content of the response for a given choice that is displayed on the UI
+tags | An array of strings for a given choice that will be used to match against resources
+includeTags | Used to match against a users response tags. If a match is found the item should be included
+excludeTags | Used to match against a users response tags. If a match is found the item should be excluded
 
 ### Single line input
 ```
@@ -84,9 +84,9 @@ excludeTags | Used to match against a users response tags. If a match is found t
 Attribute | Info
 --- | ---
 fieldType | Signifies the type of field is displayed on the UI
-name | A unique name for the question
-label | The content of the question that is displayed on the UI
-placeholder | Helpful content that will be rendered on the answer line when a given input is null
+name | A unique name for the item
+label | The content of the item that is displayed on the UI
+placeholder | Helpful content that will be rendered inside the response input when a given input is null
 # Configuring resources
 Resources are imported from the file `resource.json`
 ## Resource (file) structure
@@ -113,5 +113,5 @@ Attribute | Info
 --- | ---
 Name | The name of the resource to be displayed as the resource heading
 Content | Information about the resource that will be displayed under the heading
-includeTags | Used to match against a users response tags. If a match is found the question should be included
-excludeTags | Used to match against a users response tags. If a match is found the question should be excluded
+includeTags | Used to match against a users response tags. If a match is found the resource should be included
+excludeTags | Used to match against a users response tags. If a match is found the resource should be excluded
