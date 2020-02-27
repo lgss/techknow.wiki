@@ -113,6 +113,5 @@ Attribute | Info
 --- | ---
 Name | The name of the resource to be displayed as the resource heading
 Content | Information about the resource that will be displayed under the heading
-Tags | An array of strings that are used to match resources to the tags of answers questions
 includeTags | Used to match against a users response tags. If a match is found the question should be included
 excludeTags | Used to match against a users response tags. If a match is found the question should be excluded
