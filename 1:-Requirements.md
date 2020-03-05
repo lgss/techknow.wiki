@@ -2,6 +2,8 @@
 * Git
 * Visual studio code IDE
 * Clone of source code
+* Docker
+* AWS-SAM CLI
 ### For development
 * [Vetur - vue.js tooling (Visual studio extension)](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 * Vue dev tools - browser debugging: [Chrome](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) | Firefox
