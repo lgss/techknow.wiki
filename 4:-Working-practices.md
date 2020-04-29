@@ -3,4 +3,4 @@
 * Make changes
 * Publish the branch
 * Raise a pull request to master
-* Assign a lead dev to review the pull
+* A pull request requires at least 2 reviews approval before it can be merged
