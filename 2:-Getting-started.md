@@ -1,4 +1,4 @@
- ## Opening project in local development environment
+## Opening project in local development environment (windows)
 * open visual studio code
 * click `file` on the toolbar
 * click `open folder` on the revealed drop down
