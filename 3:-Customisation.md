@@ -1,5 +1,5 @@
 # Assessment
-The assessment options are imported by making a GET request to the rekommend-api.
+The assessment options are imported by making a GET request to the rekommend-api endpoint.
 
 ## Page structure
 An assessment is made up of one or more pages and needs to be formatted as follows;
