@@ -1,5 +1,6 @@
 # Assessment
-The Assessment is imported from the file `assess.json`.
+The assessment options are imported by making a GET request to the rekommend-api.
+
 ## Page structure
 An assessment is made up of one or more pages and needs to be formatted as follows;
 ```
