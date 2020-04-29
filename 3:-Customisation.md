@@ -1,7 +1,7 @@
-# Assessment
+## Assessment
 The assessment options are imported by making a GET request to the rekommend-api endpoint.
 
-## Page structure
+### Page structure
 An assessment is made up of one or more pages and needs to be formatted as follows;
 ```
 {
@@ -18,9 +18,9 @@ Attribute | Info
 pages | An array of page objects
 title | This will appear at the top of each page
 items | An array of item objects that will populate as items on a page
-## Field types
+### Field types
 The items array can handle one or more item. In order for a item to display correctly it needs to be added to the items array using one of the following structures;
-### Single choice
+#### Single choice
 ```
 {
     "fieldType": "single-choice-input",
@@ -46,7 +46,7 @@ value | The content of the response for a given choice that is displayed on the 
 tags | An array of strings for a given choice that will be used to match against resources
 includeTags | Used to match against a users response tags. If a match is found the item should be included
 excludeTags | Used to match against a users response tags. If a match is found the item should be excluded
-### Multiple choice
+#### Multiple choice
 ```
 {
     "fieldType": "multiple-choice-input",
@@ -73,7 +73,7 @@ tags | An array of strings for a given choice that will be used to match against
 includeTags | Used to match against a users response tags. If a match is found the item should be included
 excludeTags | Used to match against a users response tags. If a match is found the item should be excluded
 
-### Single line input
+#### Single line input
 ```
 {
     "fieldType": "small-text-input",
@@ -88,9 +88,9 @@ fieldType | Signifies the type of field is displayed on the UI
 name | A unique name for the item
 label | The content of the item that is displayed on the UI
 placeholder | Helpful content that will be rendered inside the response input when a given input is null
-# Configuring resources
+## Configuring resources
 Resources are imported from the file `resource.json`
-## Resource (file) structure
+### Resource (file) structure
 The resource file is made up of one or more resource and should be formatted as follows;
 ```
 {
@@ -100,7 +100,7 @@ The resource file is made up of one or more resource and should be formatted as 
 Attribute | Info
 --- | ---
 resources | An array of resource objects
-## Resource structure
+### Resource structure
 The resources array is filled with resource objects that should be formatted as follow;
 ```
 {
