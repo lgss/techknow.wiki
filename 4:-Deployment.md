@@ -1,2 +1,3 @@
 ## Command line deployment
 * Run `vue-cli-service s3-deploy` on the command line from the project folder to begin deployment. **Note** this function requires you to have set an environment variable for `VUE_APP_S3D_BUCKET`
+* If your deployment created a new bucket then you'll need to configure the bucket, once created, to run a static site. Information on how to do this can be found [here](https://docs.aws.amazon.com/AmazonS3/latest/dev/HowDoIWebsiteConfiguration.html)
