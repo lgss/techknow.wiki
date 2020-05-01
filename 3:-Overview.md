@@ -1,13 +1,13 @@
 ## Home
 General configuration (including homepage content) is imported by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/config/general
+curl {endpoint}/config/general
 ```
 
 ## Assess
 When the assess page is loading journey information is imported by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/journeys/
+curl {endpoint}/journeys/
 ```
 
 ## Results
@@ -16,11 +16,11 @@ When the results page is loaded, the outcome of the assessment is passed through
 ### Resources
 Resources are imported by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/resources/
+curl {endpoint}/resources/
 ```
 
 ### Positive outcome
 Where no resources are returned positive outcome content is imported by making a GET request to the rekommend-api endpoint.
 ```
-{endpoint}/config/positive-outcome
+curl {endpoint}/config/positive-outcome
 ```
