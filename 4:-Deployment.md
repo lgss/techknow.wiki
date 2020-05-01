@@ -1,1 +1,2 @@
-// Deployment
+## Command line deployment
+* Run `vue-cli-service s3-deploy` on the command line from the project folder to begin deployment. **Note** this function requires you to have set an environment variable for `VUE_APP_S3D_BUCKET`
