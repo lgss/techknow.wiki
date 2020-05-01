@@ -14,7 +14,7 @@ VUE_APP_API_ENDPOINT = endpoint_here
 ```
 * click `terminal` on the toolbar
 * click `new terminal` on the revealed drop down
-* In the terminal window type `npm run serve`
+* in the terminal window type `npm run serve`
 
 ## Configuring automated user tests
 * click `terminal` on the toolbar
@@ -28,7 +28,7 @@ VUE_APP_API_ENDPOINT = endpoint_here
 * type `python: configure tests`
 * select `unittest`, `tests`, `*test*.py`
 * select `tests` icon from the activity bar
-* If tests are not displaying, select `discover tests` icon form the tests side bar
+* if tests are not displaying, select `discover tests` icon form the tests side bar
 
 ## Running automated user tests locally
 * **Important:** Run the project locally
