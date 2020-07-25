@@ -38,6 +38,7 @@ ROOT=http://127.0.0.1:8080/
 TITLE=techKnow (Dev)
 ```
 (or add to separate or external file and reference in settings.json with "python.envFile")
+* VS Code will need to be restarted after any changes to .env
 * make sure chromedriver.exe is in your local path variable (or saved in the project root)
 * select `tests` icon from the activity bar
 * select `run all tests` icon to run all tests or expand the tree to find an select the `run icon` next to a specific test
